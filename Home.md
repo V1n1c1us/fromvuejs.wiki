@@ -47,3 +47,4 @@ Example:
 * https://vuejs-tips.github.io/vue-the-mask/
 * https://viacep.com.br/
 * http://getbootstrap.com/
+* https://www.npmjs.com/package/bootstrap-vue
