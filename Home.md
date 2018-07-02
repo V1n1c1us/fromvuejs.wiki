@@ -36,6 +36,11 @@ Example:
 
 `viacep.com.br/ws/01001000/json/`
 
+## Build Project
+
+`$ npm run dev`
+
+
 ### **References**
 * https://vuejs.org/
 * https://www.npmjs.com/package/vue-cli
